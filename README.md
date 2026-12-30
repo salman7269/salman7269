@@ -156,4 +156,32 @@ Healthcare and life sciences · Bioinformatics · Pharma R&D and drug discovery 
 
 ---
 
+## Repository index
+
+**AI engineering reference builds** — runnable, tested, CI green
+
+- [foundry-servicenow-mcp-assistant](https://github.com/salman7269/foundry-servicenow-mcp-assistant) — Azure AI Foundry models, MCP tool layer, ServiceNow actions behind a FastAPI backend
+- [verified-research-crew](https://github.com/salman7269/verified-research-crew) — four-agent CrewAI pipeline that refuses to report a claim it cannot trace to its source
+- [biomed-rag-assistant](https://github.com/salman7269/biomed-rag-assistant) — hybrid retrieval with a labelled question set and an ablation over index decisions
+
+**Applied generative AI**
+
+- [chatbot_using_gemini_LLM](https://github.com/salman7269/chatbot_using_gemini_LLM) — Streamlit chatbot built on Google Gemini
+- [Image-Analysis-using-Gemini-Pro-Vision](https://github.com/salman7269/Image-Analysis-using-Gemini-Pro-Vision) — multimodal image analysis with Gemini Pro Vision
+
+**Machine learning foundations**
+
+- [Insurance_Amount_prediction](https://github.com/salman7269/Insurance_Amount_prediction) — regression model served through Flask
+- [ASD_child](https://github.com/salman7269/ASD_child) — screening classifier with a Flask front end
+- [Linear_Regression](https://github.com/salman7269/Linear_Regression) — regression fundamentals, worked through in a notebook
+
+**Earlier QA automation work**
+
+- [Selenium_maven](https://github.com/salman7269/Selenium_maven) — Selenium WebDriver suite in Java with Maven
+- [orangeHRM](https://github.com/salman7269/orangeHRM) — web test automation against the OrangeHRM application
+
+Client platform work — a multi-tenant AI analytics product spanning ten private repositories across tenant frontends, platform services and Python AI backends — is under NDA and not public. Happy to walk through the architecture and my contribution on a call.
+
+---
+
 **Have a workflow to automate or an AI product idea to discuss?** Message me on [LinkedIn](https://www.linkedin.com/in/salman-shaikh-ai/) or by [email](mailto:salmanshaikh43622@gmail.com).
