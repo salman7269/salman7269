@@ -11,7 +11,7 @@ I design and ship production AI systems: multi-agent workflows, retrieval-augmen
 
 ## Featured projects
 
-Both are runnable rebuilds of architectures I delivered in production, written independently with no client code or data. Both run locally with no API keys.
+Runnable rebuilds of architectures I delivered in production, written independently with no client code or data. All of them run locally with no API keys.
 
 **[ServiceNow AI Assistant on Azure AI Foundry with MCP](https://github.com/salman7269/foundry-servicenow-mcp-assistant)**
 
@@ -24,6 +24,12 @@ An IT service desk assistant that answers how-to questions from the knowledge ba
 A four-agent CrewAI pipeline that researches a question against the published literature and refuses to report a claim it cannot trace back to the abstract it cites. Agents search, read, extract and write; a deterministic verification step sits between them and the report, catching invented figures, invented terms, reversed findings and fabricated sources. Anything that fails is flagged for a reviewer rather than quietly dropped.
 
 `CrewAI` `Multi-agent` `RAG` `PubMed` `Hallucination detection` `Python`
+
+**[Biomedical RAG assistant with a measured retrieval harness](https://github.com/salman7269/biomed-rag-assistant)**
+
+An evidence-grounded question answering system over biomedical abstracts, built so the retrieval is measured rather than asserted. BM25, LSA dense retrieval and reciprocal rank fusion run against a labelled 26-question set, and an ablation turns off one index decision at a time to show what each is actually worth. Answers carry citations, and groundedness is scored against the passages retrieved.
+
+`RAG` `BM25` `Hybrid retrieval` `Evaluation` `nDCG` `Python`
 
 ---
 
@@ -66,6 +72,7 @@ A four-agent CrewAI pipeline that researches a question against the published li
 - Real-time assistant grounded in PubMed and proprietary life-science databases, giving evidence-backed answers to bioinformatics teams.
 - Low-latency retrieval and inference pipelines built for live research workflows, with retrieval quality measured using RAGAS.
 - *Stack:* RAG, FAISS, ChromaDB, embeddings, RAGAS, FastAPI, React, Python
+- *Independent rebuild of this design:* [biomed-rag-assistant](https://github.com/salman7269/biomed-rag-assistant)
 
 **Machine learning for drug discovery**
 - Neural network that predicts directionality in protein-protein interaction networks, supporting pathway reconstruction and drug-target identification.
