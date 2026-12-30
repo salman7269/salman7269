@@ -9,13 +9,21 @@ I design and ship production AI systems: multi-agent workflows, retrieval-augmen
 
 ---
 
-## Featured project
+## Featured projects
+
+Both are runnable rebuilds of architectures I delivered in production, written independently with no client code or data. Both run locally with no API keys.
 
 **[ServiceNow AI Assistant on Azure AI Foundry with MCP](https://github.com/salman7269/foundry-servicenow-mcp-assistant)**
 
-An IT service desk assistant that answers how-to questions from the knowledge base, raises incidents and service requests, and checks ticket status in ServiceNow. Azure AI Foundry models drive a FastAPI backend, every ServiceNow action goes through an MCP server, and nothing changes without the user's approval. It is a runnable rebuild of an architecture I delivered in production, written independently with no client code or data, and it runs locally with no keys.
+An IT service desk assistant that answers how-to questions from the knowledge base, raises incidents and service requests, and checks ticket status in ServiceNow. Azure AI Foundry models drive a FastAPI backend, every ServiceNow action goes through an MCP server, and nothing changes without the user's approval.
 
 `Azure AI Foundry` `MCP` `ServiceNow` `FastAPI` `Agentic AI` `Python`
+
+**[Verified literature research crew](https://github.com/salman7269/verified-research-crew)**
+
+A four-agent CrewAI pipeline that researches a question against the published literature and refuses to report a claim it cannot trace back to the abstract it cites. Agents search, read, extract and write; a deterministic verification step sits between them and the report, catching invented figures, invented terms, reversed findings and fabricated sources. Anything that fails is flagged for a reviewer rather than quietly dropped.
+
+`CrewAI` `Multi-agent` `RAG` `PubMed` `Hallucination detection` `Python`
 
 ---
 
@@ -52,6 +60,7 @@ An IT service desk assistant that answers how-to questions from the knowledge ba
 - Specialised agents for web search, data extraction, validation, summarisation and structured report generation from scientific publications and online healthcare sources.
 - **Result:** manual research and information-retrieval time cut by more than 60%, with research-ready datasets as output.
 - *Stack:* CrewAI, LangChain, LLMs, Serper API, Zyte API, Python
+- *Independent rebuild of this design:* [verified-research-crew](https://github.com/salman7269/verified-research-crew)
 
 **Biomedical RAG chatbot for researchers**
 - Real-time assistant grounded in PubMed and proprietary life-science databases, giving evidence-backed answers to bioinformatics teams.
