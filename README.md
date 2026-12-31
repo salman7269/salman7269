@@ -31,6 +31,12 @@ An evidence-grounded question answering system over biomedical abstracts, built 
 
 `RAG` `BM25` `Hybrid retrieval` `Evaluation` `nDCG` `Python`
 
+**[Drug-target discovery: direction prediction and target ranking](https://github.com/salman7269/drug-target-discovery)**
+
+A protein-protein interaction direction model and an XGBoost target ranker, built around an evaluation harness that measures what the split is worth. Holding out proteins instead of edges drops AUC by 0.078; holding out whole indications and dropping publication counts drops nDCG@10 by 0.195. A feature-gain breakdown shows 83% of the ranker's signal coming from how well studied a target already is.
+
+`TensorFlow` `XGBoost` `Learning to rank` `Leakage-aware evaluation` `Python`
+
 ---
 
 ## What I build
@@ -78,6 +84,7 @@ An evidence-grounded question answering system over biomedical abstracts, built 
 - Neural network that predicts directionality in protein-protein interaction networks, supporting pathway reconstruction and drug-target identification.
 - XGBoost ranking model that prioritises therapeutic targets by indication using druggability, novelty and literature features.
 - *Stack:* TensorFlow, XGBoost, scikit-learn, Pandas, NumPy, SQL
+- *Independent rebuild of this design:* [drug-target-discovery](https://github.com/salman7269/drug-target-discovery)
 
 ---
 
@@ -163,6 +170,7 @@ Healthcare and life sciences · Bioinformatics · Pharma R&D and drug discovery 
 - [foundry-servicenow-mcp-assistant](https://github.com/salman7269/foundry-servicenow-mcp-assistant) — Azure AI Foundry models, MCP tool layer, ServiceNow actions behind a FastAPI backend
 - [verified-research-crew](https://github.com/salman7269/verified-research-crew) — four-agent CrewAI pipeline that refuses to report a claim it cannot trace to its source
 - [biomed-rag-assistant](https://github.com/salman7269/biomed-rag-assistant) — hybrid retrieval with a labelled question set and an ablation over index decisions
+- [drug-target-discovery](https://github.com/salman7269/drug-target-discovery) — PPI direction model and XGBoost target ranker, measured under leakage-free splits
 
 **Applied generative AI**
 
